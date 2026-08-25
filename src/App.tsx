@@ -320,7 +320,7 @@ export default function App() {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
-        className="relative pt-20 pb-24 md:pt-28 md:pb-32 px-4 md:px-6 overflow-hidden"
+        className="relative pt-24 pb-12 lg:pt-32 lg:pb-16 px-4 md:px-6 min-h-[90vh] flex items-center overflow-hidden"
       >
         {/* Abstract Background Effects */}
         <div className="absolute top-[-20%] left-[-10%] w-[50%] h-[60%] bg-[#BEE0C8] dark:bg-[#7FB38C]/10 rounded-full blur-[120px] opacity-60 z-0 pointer-events-none"></div>
@@ -329,11 +329,11 @@ export default function App() {
         {/* Pattern overlay */}
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMCwgMCwgMCwgMC4wNSkiLz48L3N2Zz4=')] dark:bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMSIgY3k9IjEiIHI9IjEiIGZpbGw9InJnYmEoMjU1LCAyNTUsIDI1NSwgMC4wNSkiLz48L3N2Zz4=')] z-0 pointer-events-none"></div>
 
-        <div className="w-full max-w-[96%] xl:max-w-[98%] mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-8 lg:gap-16 xl:gap-24 items-center relative z-10">
+        <div className="w-full max-w-[96%] xl:max-w-[1400px] mx-auto grid lg:grid-cols-[1fr_0.9fr] gap-8 lg:gap-12 items-center relative z-10">
           <div className="text-center lg:text-left">
             
             {/* Social Proof Above Fold */}
-            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-6">
               <div className="flex items-center gap-2 bg-white/60 dark:bg-slate-800/60 backdrop-blur-sm px-4 py-1.5 rounded-full border border-slate-200/50 dark:border-slate-700/50 shadow-sm">
                 <div className="flex text-[#F59E0B]">
                   {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 fill-current" />)}
@@ -356,68 +356,68 @@ export default function App() {
               O GUIA DEFINITIVO PARA FAMÍLIAS
             </div>
             
-            <h1 className="text-5xl md:text-6xl lg:text-[72px] xl:text-[84px] font-black leading-[1.05] text-slate-900 dark:text-slate-100 mb-8 tracking-tighter">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black leading-[1.05] text-slate-900 dark:text-slate-100 mb-6 tracking-tighter">
               Entenda e Apoie Quem Convive com <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7955E6] to-[#A084E8]">Síndrome de Tourette</span>
             </h1>
             
-            <ul className="space-y-4 mb-12 text-left w-full lg:max-w-2xl mx-auto lg:mx-0">
-              <li className="flex items-start gap-4 bg-white/60 dark:bg-slate-800/40 backdrop-blur-sm p-5 rounded-2xl border border-slate-200/50 dark:border-slate-700/50 shadow-sm hover:shadow-md transition-shadow">
-                <CheckCircle2 className="w-7 h-7 text-[#7FB38C] shrink-0 mt-0.5" strokeWidth={2.5} />
-                <span className="text-lg md:text-xl text-slate-700 dark:text-slate-300 font-medium leading-snug">Aprenda estratégias validadas para lidar com <strong className="text-slate-900 dark:text-white font-bold">crises e tiques</strong> no dia a dia.</span>
+            <ul className="space-y-3 mb-8 text-left w-full lg:max-w-xl mx-auto lg:mx-0">
+              <li className="flex items-start gap-3 bg-white/60 dark:bg-slate-800/40 backdrop-blur-sm p-3.5 md:p-4 rounded-2xl border border-slate-200/50 dark:border-slate-700/50 shadow-sm hover:shadow-md transition-shadow">
+                <CheckCircle2 className="w-6 h-6 md:w-7 md:h-7 text-[#7FB38C] shrink-0 mt-0.5" strokeWidth={2.5} />
+                <span className="text-base md:text-lg text-slate-700 dark:text-slate-300 font-medium leading-snug">Aprenda estratégias validadas para lidar com <strong className="text-slate-900 dark:text-white font-bold">crises e tiques</strong> no dia a dia.</span>
               </li>
-              <li className="flex items-start gap-4 bg-white/60 dark:bg-slate-800/40 backdrop-blur-sm p-5 rounded-2xl border border-slate-200/50 dark:border-slate-700/50 shadow-sm hover:shadow-md transition-shadow">
-                <CheckCircle2 className="w-7 h-7 text-[#7FB38C] shrink-0 mt-0.5" strokeWidth={2.5} />
-                <span className="text-lg md:text-xl text-slate-700 dark:text-slate-300 font-medium leading-snug">Melhore a comunicação e proteja a <strong className="text-slate-900 dark:text-white font-bold">autoestima</strong> no ambiente familiar.</span>
+              <li className="flex items-start gap-3 bg-white/60 dark:bg-slate-800/40 backdrop-blur-sm p-3.5 md:p-4 rounded-2xl border border-slate-200/50 dark:border-slate-700/50 shadow-sm hover:shadow-md transition-shadow">
+                <CheckCircle2 className="w-6 h-6 md:w-7 md:h-7 text-[#7FB38C] shrink-0 mt-0.5" strokeWidth={2.5} />
+                <span className="text-base md:text-lg text-slate-700 dark:text-slate-300 font-medium leading-snug">Melhore a comunicação e proteja a <strong className="text-slate-900 dark:text-white font-bold">autoestima</strong> no ambiente familiar.</span>
               </li>
-              <li className="flex items-start gap-4 bg-white/60 dark:bg-slate-800/40 backdrop-blur-sm p-5 rounded-2xl border border-slate-200/50 dark:border-slate-700/50 shadow-sm hover:shadow-md transition-shadow">
-                <CheckCircle2 className="w-7 h-7 text-[#7FB38C] shrink-0 mt-0.5" strokeWidth={2.5} />
-                <span className="text-lg md:text-xl text-slate-700 dark:text-slate-300 font-medium leading-snug">Tenha um suporte emocional passo a passo para <strong className="text-slate-900 dark:text-white font-bold">não se sentir sozinho(a)</strong>.</span>
+              <li className="flex items-start gap-3 bg-white/60 dark:bg-slate-800/40 backdrop-blur-sm p-3.5 md:p-4 rounded-2xl border border-slate-200/50 dark:border-slate-700/50 shadow-sm hover:shadow-md transition-shadow">
+                <CheckCircle2 className="w-6 h-6 md:w-7 md:h-7 text-[#7FB38C] shrink-0 mt-0.5" strokeWidth={2.5} />
+                <span className="text-base md:text-lg text-slate-700 dark:text-slate-300 font-medium leading-snug">Tenha um suporte emocional passo a passo para <strong className="text-slate-900 dark:text-white font-bold">não se sentir sozinho(a)</strong>.</span>
               </li>
             </ul>
             
-            <div className="flex flex-col items-center lg:items-start bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 shadow-xl relative overflow-hidden w-full lg:max-w-2xl mx-auto lg:mx-0">
-              <div className="absolute top-0 right-0 w-40 h-40 bg-[#7955E6]/5 dark:bg-[#7955E6]/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div className="flex flex-col items-center lg:items-start bg-white dark:bg-slate-800 p-6 md:p-8 rounded-3xl border border-slate-200 dark:border-slate-700 shadow-xl relative overflow-hidden w-full lg:max-w-xl mx-auto lg:mx-0">
+              <div className="absolute top-0 right-0 w-32 h-32 bg-[#7955E6]/5 dark:bg-[#7955E6]/10 rounded-full blur-2xl pointer-events-none"></div>
               
-              <div className="flex items-center gap-4 mb-6 relative z-10">
-                <span className="text-xl text-slate-400 line-through font-bold">De R$ 29,90</span>
-                <span className="bg-[#FCF5E3] border border-[#F59E0B]/30 text-[#B45309] font-black px-5 py-2 rounded-full text-base shadow-sm animate-pulse flex items-center gap-2">
-                  <Clock className="w-5 h-5" /> APENAS HOJE: R$ 15,00
+              <div className="flex items-center gap-3 mb-5 relative z-10">
+                <span className="text-lg md:text-xl text-slate-400 line-through font-bold">De R$ 29,90</span>
+                <span className="bg-[#FCF5E3] border border-[#F59E0B]/30 text-[#B45309] font-black px-4 py-1.5 md:px-5 md:py-2 rounded-full text-sm md:text-base shadow-sm animate-pulse flex items-center gap-1.5 md:gap-2">
+                  <Clock className="w-4 h-4 md:w-5 md:h-5" /> APENAS HOJE: R$ 15,00
                 </span>
               </div>
               <a 
                 href="https://pay.kiwify.com.br/IIJ0CSl" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="relative z-10 bg-[#7955E6] hover:bg-[#6A4CD1] transform hover:-translate-y-1 transition-all duration-300 text-white rounded-2xl py-5 px-12 font-black text-2xl shadow-[0_15px_35px_rgba(121,85,230,0.4)] hover:shadow-[0_20px_40px_rgba(121,85,230,0.5)] w-full text-center shimmer-btn flex flex-col items-center leading-tight"
+                className="relative z-10 bg-[#7955E6] hover:bg-[#6A4CD1] transform hover:-translate-y-1 transition-all duration-300 text-white rounded-2xl py-4 px-8 md:px-10 font-black text-xl md:text-2xl shadow-[0_15px_35px_rgba(121,85,230,0.4)] hover:shadow-[0_20px_40px_rgba(121,85,230,0.5)] w-full text-center shimmer-btn flex flex-col items-center leading-tight"
               >
                 <span>QUERO BAIXAR O GUIA AGORA</span>
-                <span className="text-base font-medium opacity-90 mt-1.5 uppercase tracking-wider">Acesso Imediato</span>
+                <span className="text-sm md:text-base font-medium opacity-90 mt-1 uppercase tracking-wider">Acesso Imediato</span>
               </a>
-              <div className="flex flex-wrap justify-center lg:justify-start items-center gap-6 mt-8 text-base text-slate-500 dark:text-slate-400 font-bold relative z-10">
-                <div className="flex items-center gap-2"><ShieldCheck className="w-6 h-6 text-[#7FB38C]" /> Compra 100% Segura</div>
-                <div className="flex items-center gap-2"><BadgeCheck className="w-6 h-6 text-[#7955E6]" /> 7 Dias de Garantia</div>
+              <div className="flex flex-wrap justify-center lg:justify-start items-center gap-4 mt-6 text-sm md:text-base text-slate-500 dark:text-slate-400 font-bold relative z-10">
+                <div className="flex items-center gap-1.5 md:gap-2"><ShieldCheck className="w-5 h-5 md:w-6 md:h-6 text-[#7FB38C]" /> Compra Segura</div>
+                <div className="flex items-center gap-1.5 md:gap-2"><BadgeCheck className="w-5 h-5 md:w-6 md:h-6 text-[#7955E6]" /> 7 Dias de Garantia</div>
               </div>
             </div>
             
           </div>
           
-          <div className="relative mx-auto w-full flex justify-center items-center mt-20 lg:mt-0">
+          <div className="relative mx-auto w-full flex justify-center items-center mt-12 lg:mt-0">
             {/* Ambient Glow for Book */}
-            <div className="absolute w-[120%] h-[120%] bg-[#C1DFCD] dark:bg-[#7FB38C]/20 rounded-full -z-10 blur-[100px] opacity-70 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+            <div className="absolute w-[120%] h-[120%] bg-[#C1DFCD] dark:bg-[#7FB38C]/20 rounded-full -z-10 blur-[80px] opacity-70 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
             
             <div className="relative z-20">
               {/* Floating Badge 1 */}
               <motion.div 
                 animate={{ y: [0, -10, 0] }}
                 transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-                className="absolute -top-8 -right-6 lg:-right-12 bg-white dark:bg-slate-800 p-4 lg:p-5 rounded-3xl shadow-xl border border-slate-100 dark:border-slate-700 z-30 flex items-center gap-4 backdrop-blur-md bg-white/90 dark:bg-slate-800/90"
+                className="absolute -top-6 -right-4 lg:-right-8 bg-white dark:bg-slate-800 p-3 lg:p-4 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 z-30 flex items-center gap-3 backdrop-blur-md bg-white/90 dark:bg-slate-800/90"
               >
-                <div className="bg-[#FCF5E3] dark:bg-[#F59E0B]/20 p-3 rounded-full">
-                  <Star className="w-6 h-6 lg:w-8 lg:h-8 text-[#F59E0B]" fill="currentColor" />
+                <div className="bg-[#FCF5E3] dark:bg-[#F59E0B]/20 p-2 lg:p-2.5 rounded-full">
+                  <Star className="w-5 h-5 lg:w-6 lg:h-6 text-[#F59E0B]" fill="currentColor" />
                 </div>
                 <div>
-                  <p className="text-xs lg:text-sm font-bold text-slate-500 dark:text-slate-400 uppercase leading-none mb-1.5">Conteúdo</p>
-                  <p className="text-lg lg:text-2xl font-black text-slate-900 dark:text-white leading-none">100% Digital</p>
+                  <p className="text-[10px] lg:text-xs font-bold text-slate-500 dark:text-slate-400 uppercase leading-none mb-1">Conteúdo</p>
+                  <p className="text-sm lg:text-lg font-black text-slate-900 dark:text-white leading-none">100% Digital</p>
                 </div>
               </motion.div>
 
@@ -425,14 +425,14 @@ export default function App() {
               <motion.div 
                 animate={{ y: [0, 10, 0] }}
                 transition={{ repeat: Infinity, duration: 5, ease: "easeInOut", delay: 1 }}
-                className="absolute -bottom-10 -left-6 lg:-left-16 bg-white dark:bg-slate-800 p-4 lg:p-5 rounded-3xl shadow-xl border border-slate-100 dark:border-slate-700 z-30 flex items-center gap-4 backdrop-blur-md bg-white/90 dark:bg-slate-800/90"
+                className="absolute -bottom-8 -left-4 lg:-left-10 bg-white dark:bg-slate-800 p-3 lg:p-4 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 z-30 flex items-center gap-3 backdrop-blur-md bg-white/90 dark:bg-slate-800/90"
               >
-                <div className="bg-[#E4F1F5] dark:bg-[#7FB38C]/20 p-3 rounded-full">
-                  <Heart className="w-6 h-6 lg:w-8 lg:h-8 text-[#2F643C] dark:text-[#7FB38C]" fill="currentColor" />
+                <div className="bg-[#E4F1F5] dark:bg-[#7FB38C]/20 p-2 lg:p-2.5 rounded-full">
+                  <Heart className="w-5 h-5 lg:w-6 lg:h-6 text-[#2F643C] dark:text-[#7FB38C]" fill="currentColor" />
                 </div>
                 <div>
-                  <p className="text-xs lg:text-sm font-bold text-slate-500 dark:text-slate-400 uppercase leading-none mb-1.5">Aprovado por</p>
-                  <p className="text-lg lg:text-2xl font-black text-slate-900 dark:text-white leading-none">Especialistas</p>
+                  <p className="text-[10px] lg:text-xs font-bold text-slate-500 dark:text-slate-400 uppercase leading-none mb-1">Aprovado por</p>
+                  <p className="text-sm lg:text-lg font-black text-slate-900 dark:text-white leading-none">Especialistas</p>
                 </div>
               </motion.div>
 
@@ -440,28 +440,28 @@ export default function App() {
                 animate={{ y: [-5, 5, -5] }}
                 transition={{ repeat: Infinity, duration: 6, ease: "easeInOut" }}
               >
-                <div className="relative w-[300px] sm:w-[400px] lg:w-[460px] xl:w-[540px] h-[400px] sm:h-[540px] lg:h-[620px] xl:h-[720px] bg-gradient-to-br from-[#E6F0F2] via-white to-[#CBE1EA] dark:from-slate-800 dark:via-slate-800 dark:to-slate-900 rounded-r-3xl rounded-l-md shadow-[20px_30px_60px_rgba(0,0,0,0.25)] dark:shadow-[20px_30px_60px_rgba(0,0,0,0.6)] border-l-[20px] lg:border-l-[24px] border-[#8CB9CA] dark:border-[#5C7F8C] flex flex-col p-10 lg:p-12 text-center transform rotate-3 hover:rotate-0 transition-transform duration-700 mx-auto overflow-hidden before:absolute before:inset-0 before:bg-[linear-gradient(90deg,rgba(255,255,255,0.7)_0%,rgba(255,255,255,0)_12%,rgba(255,255,255,0)_88%,rgba(255,255,255,0.2)_100%)] after:absolute after:inset-y-0 after:left-[20px] lg:after:left-[24px] after:w-[1.5px] after:bg-black/15 dark:after:bg-black/40">
+                <div className="relative w-[260px] sm:w-[320px] lg:w-[380px] xl:w-[440px] h-[360px] sm:h-[440px] lg:h-[500px] xl:h-[580px] bg-gradient-to-br from-[#E6F0F2] via-white to-[#CBE1EA] dark:from-slate-800 dark:via-slate-800 dark:to-slate-900 rounded-r-3xl rounded-l-md shadow-[20px_20px_50px_rgba(0,0,0,0.25)] dark:shadow-[20px_20px_50px_rgba(0,0,0,0.5)] border-l-[16px] lg:border-l-[20px] border-[#8CB9CA] dark:border-[#5C7F8C] flex flex-col p-8 lg:p-10 text-center transform rotate-3 hover:rotate-0 transition-transform duration-700 mx-auto overflow-hidden before:absolute before:inset-0 before:bg-[linear-gradient(90deg,rgba(255,255,255,0.7)_0%,rgba(255,255,255,0)_12%,rgba(255,255,255,0)_88%,rgba(255,255,255,0.2)_100%)] after:absolute after:inset-y-0 after:left-[16px] lg:after:left-[20px] after:w-[1px] after:bg-black/15 dark:after:bg-black/40">
                   
-                  <div className="bg-[#7955E6] text-white text-xs lg:text-sm font-black uppercase tracking-widest py-2 px-6 mb-8 lg:mb-12 rounded-full mx-auto shadow-md">
+                  <div className="bg-[#7955E6] text-white text-[10px] lg:text-xs font-black uppercase tracking-widest py-1.5 px-4 mb-6 lg:mb-8 rounded-full mx-auto shadow-md">
                     Edição Atualizada
                   </div>
 
-                  <h3 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-slate-800 dark:text-white mb-3 lg:mb-4 tracking-tight">
+                  <h3 className="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight text-slate-800 dark:text-white mb-2 lg:mb-3 tracking-tight">
                     SÍNDROME DE<br/>TOURETTE
                   </h3>
-                  <p className="text-sm lg:text-base font-bold text-[#7955E6] dark:text-[#A084E8] uppercase tracking-[0.3em] mb-12 lg:mb-16">
+                  <p className="text-xs lg:text-sm font-bold text-[#7955E6] dark:text-[#A084E8] uppercase tracking-[0.2em] mb-8 lg:mb-10">
                     O Guia Completo
                   </p>
                   
                   <div className="flex-grow flex items-center justify-center relative">
-                    <div className="absolute inset-0 bg-[#BEE0C8]/50 dark:bg-[#7FB38C]/10 rounded-full blur-2xl animate-pulse"></div>
-                    <div className="w-32 h-32 lg:w-40 lg:h-40 bg-gradient-to-br from-[#BEE0C8] to-[#92C7A1] dark:from-[#7FB38C]/40 dark:to-[#7FB38C]/20 rounded-full flex items-center justify-center shadow-inner relative z-10 border-4 border-white/50 dark:border-slate-800/50">
-                      <Smile className="w-16 h-16 lg:w-20 lg:h-20 text-[#2F643C] dark:text-[#7FB38C]" strokeWidth={2} />
+                    <div className="absolute inset-0 bg-[#BEE0C8]/50 dark:bg-[#7FB38C]/10 rounded-full blur-xl animate-pulse"></div>
+                    <div className="w-24 h-24 lg:w-32 lg:h-32 bg-gradient-to-br from-[#BEE0C8] to-[#92C7A1] dark:from-[#7FB38C]/40 dark:to-[#7FB38C]/20 rounded-full flex items-center justify-center shadow-inner relative z-10 border-4 border-white/50 dark:border-slate-800/50">
+                      <Smile className="w-12 h-12 lg:w-16 lg:h-16 text-[#2F643C] dark:text-[#7FB38C]" strokeWidth={2} />
                     </div>
                   </div>
                   
-                  <div className="mt-12 lg:mt-16 pt-8 border-t-2 border-slate-200 dark:border-slate-700/50 relative z-10">
-                    <p className="text-xs lg:text-sm font-black text-slate-500 dark:text-slate-400 leading-relaxed px-4 uppercase tracking-widest">
+                  <div className="mt-8 lg:mt-12 pt-6 border-t-2 border-slate-200 dark:border-slate-700/50 relative z-10">
+                    <p className="text-[10px] lg:text-xs font-black text-slate-500 dark:text-slate-400 leading-relaxed px-2 uppercase tracking-wider">
                       Estratégias Práticas e Suporte Emocional
                     </p>
                   </div>
@@ -502,7 +502,13 @@ export default function App() {
           <h2 className="text-3xl md:text-4xl font-bold mb-16 text-slate-900 dark:text-slate-100">O QUE VOCÊ VAI APRENDER</h2>
           
           <div className="grid md:grid-cols-3 gap-12">
-            <div className="flex flex-col items-center transform hover:-translate-y-2 transition-transform duration-300">
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="flex flex-col items-center transform hover:-translate-y-2 transition-transform duration-300"
+            >
               <div className="w-24 h-24 bg-[#E4F1F5] dark:bg-slate-800 rounded-full flex items-center justify-center mb-6 shadow-sm border border-slate-200 dark:border-slate-700">
                 <Brain className="h-10 w-10 text-[#7955E6]" strokeWidth={1.5} />
               </div>
@@ -510,9 +516,15 @@ export default function App() {
               <p className="text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                 Identificação de tiques motores e vocais, compreendendo as diferenças e complexidades de cada um em diferentes fases.
               </p>
-            </div>
+            </motion.div>
             
-            <div className="flex flex-col items-center transform hover:-translate-y-2 transition-transform duration-300">
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="flex flex-col items-center transform hover:-translate-y-2 transition-transform duration-300"
+            >
               <div className="w-24 h-24 bg-[#E4F1F5] dark:bg-slate-800 rounded-full flex items-center justify-center mb-6 shadow-sm border border-slate-200 dark:border-slate-700">
                 <Star className="h-10 w-10 text-[#7955E6]" strokeWidth={1.5} />
               </div>
@@ -520,9 +532,15 @@ export default function App() {
               <p className="text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                 Estratégias práticas para lidar com o estresse, reduzir a frequência dos tiques e melhorar o conforto no dia a dia.
               </p>
-            </div>
+            </motion.div>
             
-            <div className="flex flex-col items-center transform hover:-translate-y-2 transition-transform duration-300">
+            <motion.div 
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="flex flex-col items-center transform hover:-translate-y-2 transition-transform duration-300"
+            >
               <div className="w-24 h-24 bg-[#E4F1F5] dark:bg-slate-800 rounded-full flex items-center justify-center mb-6 shadow-sm border border-slate-200 dark:border-slate-700">
                 <Heart className="h-10 w-10 text-[#7955E6]" strokeWidth={1.5} />
               </div>
@@ -530,7 +548,7 @@ export default function App() {
               <p className="text-slate-600 dark:text-slate-300 font-medium leading-relaxed">
                 O apoio familiar é fundamental. Aprenda como acolher, conversar e estruturar uma rede de apoio sólida e compreensiva.
               </p>
-            </div>
+            </motion.div>
           </div>
         </div>
       </motion.section>
