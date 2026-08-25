@@ -44,7 +44,7 @@ export default function App() {
               <a href="#sintomas" className="hover:text-blue-600 transition">Sintomas</a>
               <a href="#conteudo" className="hover:text-blue-600 transition">Conteúdo do Guia</a>
               <a href="#faq" className="hover:text-blue-600 transition">FAQ</a>
-              <a href="https://pay.kiwify.com.br/WvWjV9V" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-500 text-white px-5 py-2.5 rounded-full font-bold transition flex items-center gap-2 shadow-lg shadow-green-600/20">
+              <a href="https://pay.kiwify.com.br/IIJ0CSl" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-500 text-white px-5 py-2.5 rounded-full font-bold transition flex items-center gap-2 shadow-lg shadow-green-600/20">
                 <BookOpen className="w-4 h-4" /> Quero o Guia Agora
               </a>
             </div>
@@ -73,7 +73,7 @@ export default function App() {
                 Um material direto ao ponto, feito para pais, educadores e familiares que buscam estratégias práticas para reduzir as crises e devolver a qualidade de vida para quem amam.
               </p>
               <div className="flex flex-col gap-3">
-                <a href="https://pay.kiwify.com.br/WvWjV9V" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-500 text-white px-6 py-4 rounded-xl font-black transition-transform hover:scale-[1.02] flex items-center justify-center gap-2 text-xl shadow-lg shadow-green-600/20">
+                <a href="https://pay.kiwify.com.br/IIJ0CSl" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-500 text-white px-6 py-4 rounded-xl font-black transition-transform hover:scale-[1.02] flex items-center justify-center gap-2 text-xl shadow-lg shadow-green-600/20">
                   <ShoppingCart className="w-6 h-6" /> 
                   Sim, Quero Acessar o Guia!
                 </a>
@@ -334,7 +334,7 @@ export default function App() {
                   <p className="text-slate-400 text-sm mt-3">Sem mensalidades ou taxas ocultas.</p>
                 </div>
                 
-                <a href="https://pay.kiwify.com.br/WvWjV9V" target="_blank" rel="noopener noreferrer" className="w-full bg-green-500 hover:bg-green-400 text-slate-900 font-black py-4 px-8 rounded-xl text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl shadow-green-500/20">
+                <a href="https://pay.kiwify.com.br/IIJ0CSl" target="_blank" rel="noopener noreferrer" className="w-full bg-green-500 hover:bg-green-400 text-slate-900 font-black py-4 px-8 rounded-xl text-lg transition-transform hover:scale-105 flex items-center justify-center gap-2 shadow-xl shadow-green-500/20">
                   <ShoppingCart className="w-6 h-6" /> Comprar Agora
                 </a>
                 
