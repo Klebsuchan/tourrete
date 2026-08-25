@@ -34,7 +34,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
             <div className="flex items-center gap-2">
-              <Brain className="w-8 h-8 text-blue-600" />
+              <img src="/logo.svg" alt="Guia Tourette Logo" className="w-8 h-8" />
               <span className="font-bold text-xl text-slate-900">Guia<span className="text-blue-600">Tourette</span></span>
             </div>
             
@@ -374,7 +374,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-8">
           <div>
             <div className="flex items-center gap-2 mb-6">
-              <Brain className="w-6 h-6 text-blue-500" />
+              <img src="/logo.svg" alt="Guia Tourette Logo" className="w-6 h-6 grayscale brightness-200" />
               <span className="font-bold text-lg text-white">Guia<span className="text-blue-500">Tourette</span></span>
             </div>
             <p className="text-sm">Informação, acolhimento e suporte para famílias e pacientes.</p>

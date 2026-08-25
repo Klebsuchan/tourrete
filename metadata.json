@@ -1,6 +1,6 @@
 {
-  "name": "Tourette Syndrome E-book",
-  "description": "A landing page for an e-book about the symptoms of Tourette syndrome.",
+  "name": "Guia Tourette E-book",
+  "description": "Uma página de vendas (landing page) focada em conversão para um e-book sobre como lidar com a Síndrome de Tourette. Otimizada para SEO e mobile no Brasil.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
