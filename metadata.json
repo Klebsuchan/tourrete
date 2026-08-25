@@ -1,0 +1,6 @@
+{
+  "name": "Tourette Syndrome E-book",
+  "description": "A landing page for an e-book about the symptoms of Tourette syndrome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
