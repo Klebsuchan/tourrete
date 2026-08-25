@@ -56,7 +56,7 @@ export default function App() {
         </div>
       </nav>
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12 space-y-16 md:space-y-24">
         
         {/* HERO */}
         <section className="grid lg:grid-cols-2 gap-12 items-center">
@@ -68,7 +68,7 @@ export default function App() {
               Entenda e Lide com a <span className="text-blue-600">Síndrome de Tourette</span> de Forma Leve e Acolhedora
             </h1>
             
-            <div className="bg-white p-8 rounded-3xl shadow-2xl shadow-blue-900/5 border border-slate-100 relative -mr-12 lg:-mr-24 z-20">
+            <div className="bg-white p-6 sm:p-8 rounded-3xl shadow-2xl shadow-blue-900/5 border border-slate-100 relative md:-mr-12 lg:-mr-24 z-20 mt-6 md:mt-0">
               <p className="text-lg text-slate-700 font-medium mb-6">
                 Um material direto ao ponto, feito para pais, educadores e familiares que buscam estratégias práticas para reduzir as crises e devolver a qualidade de vida para quem amam.
               </p>
@@ -94,7 +94,7 @@ export default function App() {
             <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/30 to-transparent rounded-3xl"></div>
             
             {/* E-book floating badge */}
-            <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-4 z-30">
+            <div className="absolute -bottom-6 left-4 md:-left-6 bg-white p-3 sm:p-4 rounded-2xl shadow-xl border border-slate-100 flex items-center gap-3 sm:gap-4 z-30">
               <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
                 <CheckCircle2 className="w-6 h-6 text-green-600" />
               </div>
@@ -107,7 +107,7 @@ export default function App() {
         </section>
 
         {/* O QUE É */}
-        <section id="o-que-e" className="grid lg:grid-cols-2 gap-16 items-center bg-white p-10 rounded-3xl shadow-sm border border-slate-100">
+        <section id="o-que-e" className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center bg-white p-6 md:p-10 rounded-3xl shadow-sm border border-slate-100">
           <div className="space-y-6">
             <h2 className="text-3xl font-black text-slate-900">O que é a Síndrome de Tourette?</h2>
             
@@ -145,7 +145,7 @@ export default function App() {
           </div>
 
           {/* Tiques Motores */}
-          <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+          <div className="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100">
             <h3 className="text-xl font-bold text-slate-900 mb-6">Tiques Motores (Simples & Complexos)</h3>
             <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
               {[
@@ -164,7 +164,7 @@ export default function App() {
           </div>
 
           {/* Tiques Vocais */}
-          <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+          <div className="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100">
             <h3 className="text-xl font-bold text-slate-900 mb-6">Tiques Vocais (Simples & Complexos)</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {[
@@ -191,7 +191,7 @@ export default function App() {
         </section>
 
         {/* CONTEUDO DO GUIA */}
-        <section id="conteudo" className="grid md:grid-cols-2 gap-12 bg-slate-900 text-white p-10 md:p-16 rounded-3xl items-center overflow-hidden relative">
+        <section id="conteudo" className="grid md:grid-cols-2 gap-12 bg-slate-900 text-white p-8 md:p-16 rounded-3xl items-center overflow-hidden relative">
           <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_right,_var(--tw-gradient-stops))] from-blue-400 via-transparent to-transparent"></div>
           <div className="space-y-8 relative z-10">
             <h2 className="text-3xl font-black">O que você vai aprender no Guia?</h2>
@@ -279,7 +279,7 @@ export default function App() {
               { name: "Carlos e Paula", role: "Pais", text: "Linguagem simples e sem rodeios médicos. Aplicamos a estratégia de redução de estresse e já notamos os tiques vocais diminuírem na primeira semana." },
               { name: "Prof. Juliana", role: "Educadora Infantil", text: "Excelente material! Comprei para entender melhor um aluno e acabei compartilhando com toda a coordenação da escola. Fez toda a diferença." }
             ].map((dep, i) => (
-              <div key={i} className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+              <div key={i} className="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-slate-100 relative">
                 <Quote className="w-10 h-10 text-blue-100 absolute top-6 right-6" />
                 <div className="flex gap-1 mb-4">
                   {[...Array(5)].map((_, idx) => (
@@ -297,10 +297,10 @@ export default function App() {
         </section>
 
         {/* CHECKOUT / OFERTA */}
-        <section className="bg-blue-50 -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-16">
+        <section className="bg-blue-50 -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-12 md:py-16">
           <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-100">
             <div className="grid md:grid-cols-2">
-              <div className="p-10 space-y-6">
+              <div className="p-6 md:p-10 space-y-6">
                 <h2 className="text-3xl font-black text-slate-900 leading-tight">Adquira agora e transforme o convívio!</h2>
                 <p className="text-slate-600">
                   O guia completo em formato digital (PDF). Acesse imediatamente no seu celular, tablet ou computador logo após a confirmação do pagamento.
@@ -321,8 +321,8 @@ export default function App() {
                 </div>
               </div>
               
-              <div className="bg-slate-900 text-white p-10 flex flex-col justify-center items-center text-center space-y-6 relative overflow-hidden">
-                <div className="absolute top-0 inset-x-0 bg-red-600 text-white text-xs font-bold py-1 uppercase tracking-widest animate-pulse">
+              <div className="bg-slate-900 text-white p-8 md:p-10 flex flex-col justify-center items-center text-center space-y-6 relative overflow-hidden">
+                <div className="absolute top-0 inset-x-0 bg-red-600 text-white text-xs font-bold py-1.5 uppercase tracking-widest animate-pulse">
                   Últimas Horas com Desconto
                 </div>
                 <div className="pt-4">
@@ -347,7 +347,7 @@ export default function App() {
         </section>
 
         {/* FAQ */}
-        <section id="faq" className="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 max-w-4xl mx-auto w-full">
+        <section id="faq" className="bg-white p-6 md:p-10 rounded-3xl shadow-sm border border-slate-100 max-w-4xl mx-auto w-full">
           <h2 className="text-3xl font-black text-slate-900 text-center mb-8">Dúvidas Frequentes</h2>
           <div className="space-y-4">
             {[
